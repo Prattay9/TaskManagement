@@ -1,0 +1,71 @@
+.task-list {
+  width: 100%;
+}
+
+.tasks-wrapper {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  color: #666;
+  font-size: 1.1rem;
+  width: 100%;
+}
+
+.dark-mode .empty-state {
+  background: #2d2d3d;
+  color: #ccc;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 15px;
+  width: 100%;
+}
+
+.page-btn {
+  padding: 10px 24px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.page-btn:hover:not(:disabled) {
+  background: #5a67d8;
+  transform: translateY(-1px);
+}
+
+.page-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.dark-mode .page-btn:disabled {
+  background: #444;
+}
+
+.page-info {
+  padding: 8px 20px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  color: #333;
+  font-size: 14px;
+}
+
+.dark-mode .page-info {
+  background: #1a1a2e;
+  color: white;
+}

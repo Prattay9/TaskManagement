@@ -1,0 +1,46 @@
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 30px;
+  background: white;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.filter-btn.active {
+  background: #667eea;
+  color: white;
+}
+
+.dark-mode .filter-btn {
+  background: #2d2d3d;
+  color: white;
+}
+
+.dark-mode .filter-btn.active {
+  background: #667eea;
+  color: white;
+}
+
+@media (min-width: 1024px) {
+  .filter-btn {
+    padding: 12px 35px;
+    font-size: 16px;
+  }
+}
